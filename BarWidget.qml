@@ -304,8 +304,10 @@ BarWidget {
             anchors.fill: parent
             anchors.margins: Style.space(2)
             crop: true
-            // Only load art from local files, https or inline data, never other schemes.
+            // Only load art while the card is open, so a closed widget never
+            // fetches artwork. Local files, https or inline data only.
             url: {
+              if (!root.popupOpen) return ""
               const u = root.activePlayer && root.activePlayer.trackArtUrl ? String(root.activePlayer.trackArtUrl) : ""
               return /^(file|https|data):/i.test(u) ? u : ""
             }
