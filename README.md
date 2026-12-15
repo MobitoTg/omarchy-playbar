@@ -31,13 +31,6 @@ omarchy plugin add https://github.com/MobitoTg/omarchy-playbar.git --enable
 
 The widget lands beside the clock. Move it later by dragging it on the bar.
 
-To install by hand instead:
-
-```bash
-git clone https://github.com/MobitoTg/omarchy-playbar ~/.config/omarchy/plugins/mbito.playbar
-omarchy bar put mbito.playbar --section centerEnd
-```
-
 ## Use
 
 | Where | Input | What happens |
