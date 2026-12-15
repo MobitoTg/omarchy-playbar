@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mbito.now-playing",
+  "name": "Now Playing",
+  "version": "1.0.0",
+  "author": "mbito",
+  "description": "Previous, play/pause, next and a scrolling song title for any MPRIS player",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Now Playing",
+    "description": "Media controls and the playing track",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd"
+  },
+  "license": "MIT"
+}
