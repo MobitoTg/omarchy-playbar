@@ -1,12 +1,12 @@
-# Now Playing
+# Playbar
 
 Media controls for the [Omarchy](https://omarchy.org) bar. Previous, play/pause, next and the current track, for any MPRIS player.
 
-![Now Playing on the Omarchy bar](assets/hero.png)
+![Playbar on the Omarchy bar](assets/hero.png)
 
-![Now Playing in use](assets/demo.gif)
+![Playbar in use](assets/demo.gif)
 
-Now Playing works with Spotify, browsers, web apps, mpv and anything else that publishes over MPRIS. It talks to MPRIS directly through Quickshell, so there's no helper script or extra package to install. When nothing is playing, it takes no room on the bar.
+Playbar works with Spotify, browsers, web apps, mpv and anything else that publishes over MPRIS. It talks to MPRIS directly through Quickshell, so there's no helper script or extra package to install. When nothing is playing, it takes no room on the bar.
 
 ## Features
 
@@ -26,7 +26,7 @@ Now Playing works with Spotify, browsers, web apps, mpv and anything else that p
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/MobitoTg/omarchy-nowplaying.git --enable
+omarchy plugin add https://github.com/MobitoTg/omarchy-playbar.git --enable
 ```
 
 The widget lands beside the clock. Move it later by dragging it on the bar.
@@ -34,8 +34,8 @@ The widget lands beside the clock. Move it later by dragging it on the bar.
 To install by hand instead:
 
 ```bash
-git clone https://github.com/MobitoTg/omarchy-nowplaying ~/.config/omarchy/plugins/mbito.now-playing
-omarchy bar put mbito.now-playing --section centerEnd
+git clone https://github.com/MobitoTg/omarchy-playbar ~/.config/omarchy/plugins/mbito.playbar
+omarchy bar put mbito.playbar --section centerEnd
 ```
 
 ## Use
@@ -58,7 +58,7 @@ On a vertical bar, the widget shows play/pause only.
 
 ### The card
 
-![The Now Playing card](assets/popup.png)
+![The Playbar card](assets/popup.png)
 
 The card shows album art, title, artist and album, with previous, play/pause and next. When more than one player is open, it also lists each one. Click a player to pin it. The pin lasts until the shell restarts.
 
@@ -85,7 +85,7 @@ All settings are optional. Add them to the widget's entry in `~/.config/omarchy/
 To follow an Apple Music web app installed with `omarchy-webapp-install`:
 
 ```json
-{ "id": "mbito.now-playing", "windowClass": "chrome-music.apple.com__-Default" }
+{ "id": "mbito.playbar", "windowClass": "chrome-music.apple.com__-Default" }
 ```
 
 To find a window's class:
@@ -110,12 +110,12 @@ The widget's text lives in `i18n/en.json`. To add a language, add a `<code>.json
 ## Remove
 
 ```bash
-omarchy plugin remove mbito.now-playing
+omarchy plugin remove mbito.playbar
 ```
 
 ## How this was built
 
-Now Playing came out of one evening, when the media widget on my bar couldn't be clicked: the bar's drag-to-reorder was taking the clicks, and a service it depended on was missing. I run a team of AI agents on Claude Code, led by a chief-of-staff agent, and they diagnosed the fault and rebuilt the widget to talk to MPRIS directly. I set the behavior, including the previous button's three-second rule and the title click that brings the player forward. The agents wrote the code, turned it into a plugin anyone can install, checked it with Omarchy's plugin validator and rendered it headless to confirm the result. I'm mbito, a product manager who builds production software with AI agents. Read more at [mbitopm.com](https://mbitopm.com).
+Playbar came out of one evening, when the media widget on my bar couldn't be clicked: the bar's drag-to-reorder was taking the clicks, and a service it depended on was missing. I run a team of AI agents on Claude Code, led by a chief-of-staff agent, and they diagnosed the fault and rebuilt the widget to talk to MPRIS directly. I set the behavior, including the previous button's three-second rule and the title click that brings the player forward. The agents wrote the code, turned it into a plugin anyone can install, checked it with Omarchy's plugin validator and rendered it headless to confirm the result. I'm mbito, a product manager who builds production software with AI agents. Read more at [mbitopm.com](https://mbitopm.com).
 
 ## License
 

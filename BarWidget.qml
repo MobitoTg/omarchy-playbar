@@ -6,7 +6,7 @@ import qs.Ui
 import qs.Commons
 import qs.Commons as Commons
 
-// Now Playing: previous / play-pause / next and a scrolling title for any
+// Playbar: previous / play-pause / next and a scrolling title for any
 // MPRIS player. Settings (all optional) in this widget's shell.json entry:
 //   player       Only follow players whose bus name, identity or desktop entry
 //                contains this text (case-insensitive), e.g. "spotify".
@@ -16,7 +16,7 @@ import qs.Commons as Commons
 //   maxWidth     Widest the title gets before it scrolls, in px (default 180).
 BarWidget {
   id: root
-  moduleName: "mbito.now-playing"
+  moduleName: "mbito.playbar"
 
   Commons.Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
